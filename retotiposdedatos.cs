@@ -1,0 +1,10 @@
+int age = 25;
+double heigh = 1.75;
+bool is_student = true;
+string name = "Ana";
+char grade = 'A';
+Console.WriteLine($"La edad es: {age}");
+Console.WriteLine($"La altura es: {heigh}");
+Console.WriteLine($"La persona es estudiante: {is_student}");
+Console.WriteLine($"Nombre: {name}");
+Console.WriteLine($"Grado: {grade}");
